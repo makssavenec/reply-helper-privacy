@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reply Helper — Политика конфиденциальности / Privacy Policy</title>
+<style>
+  body {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #ffffff;
+  }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  h2 { font-size: 20px; margin-top: 36px; }
+  h3 { font-size: 16px; margin-top: 24px; }
+  .updated { color: #666; font-size: 14px; margin-top: 0; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  hr { border: none; border-top: 1px solid #ddd; margin: 48px 0; }
+  code { background: #f2f2f4; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  a { color: #2b62c4; }
+</style>
+</head>
+<body>
+
+<h1>Политика конфиденциальности — Reply Helper</h1>
+<p class="updated">Последнее обновление: 13 августа 2026 г.</p>
+
+<p>Reply Helper — расширение для браузера Chrome, которое помогает составлять ответы в переписке.
+Пользователь выделяет сообщение на странице чата, расширение отправляет его в модель Grok (xAI)
+и показывает варианты ответа. Ниже описано, какие данные при этом обрабатываются.</p>
+
+<h2>Кто обрабатывает данные</h2>
+<p>У расширения нет собственных серверов. Разработчик не получает, не хранит и не видит данные
+пользователя. Все данные остаются в браузере пользователя, за исключением того, что отправляется
+напрямую в API xAI для генерации ответа (см. ниже).</p>
+
+<h2>Какие данные обрабатываются</h2>
+<ul>
+  <li><strong>Текст выделенного сообщения</strong> — то сообщение из переписки, для которого запрашивается ответ.</li>
+  <li><strong>Несколько предыдущих сообщений переписки</strong> — если пользователь включил учёт контекста в настройках (по умолчанию до 6 сообщений; количество настраивается).</li>
+  <li><strong>Имена участников переписки</strong> — только если пользователь вручную указал, где они отображаются на странице.</li>
+  <li><strong>Заметки о собеседнике</strong> — факты, которые пользователь сохранил сам или которые расширение выделило из сообщений собеседника.</li>
+  <li><strong>Настройки расширения</strong> — тон, критерии ответа, выбранная модель, цветовая тема, список разрешённых сайтов.</li>
+  <li><strong>API-ключ xAI</strong> — вводится пользователем самостоятельно.</li>
+  <li><strong>История ответов и статистика расхода токенов</strong> — последние сгенерированные ответы и суммарное количество запросов/токенов.</li>
+</ul>
+<p>Расширение не собирает историю посещений, cookie, пароли, платёжные данные, геолокацию
+и не использует аналитику или трекеры.</p>
+
+<h2>Где данные хранятся</h2>
+<p>Все перечисленные данные хранятся <strong>локально</strong> в браузере пользователя через
+<code>chrome.storage.local</code> и не покидают устройство, кроме передачи в xAI, описанной ниже.
+Данные не синхронизируются между устройствами и не передаются разработчику.</p>
+
+<h2>Передача данных третьим лицам</h2>
+<p>При запросе варианта ответа расширение отправляет напрямую в API xAI
+(<code>https://api.x.ai</code>) следующее: текст выделенного сообщения, включённые пользователем
+сообщения контекста, заметки о собеседнике, имена участников (если указаны) и настройки
+тона/критериев. Это необходимо для работы функции — без отправки текста модель не может
+составить ответ.</p>
+<p>Обработка данных на стороне xAI регулируется их условиями:
+<a href="https://x.ai/legal/privacy-policy" target="_blank" rel="noopener">https://x.ai/legal/privacy-policy</a>.</p>
+<p>Никаким другим третьим лицам данные не передаются. Данные не продаются, не передаются
+для рекламы и не используются для обучения моделей разработчиком расширения.</p>
+
+<h2>На каких сайтах расширение работает</h2>
+<p>Расширение активно только на доменах, которые пользователь сам добавил в список разрешённых
+сайтов в настройках. Если список пуст, расширение не работает нигде и не читает содержимое страниц.</p>
+
+<h2>Удаление данных</h2>
+<p>Пользователь в любой момент может: очистить заметки кнопкой в панели, очистить историю ответов
+и счётчик расхода в настройках, удалить API-ключ из поля настроек. Удаление расширения из браузера
+удаляет все сохранённые им данные полностью.</p>
+
+<h2>Изменения политики</h2>
+<p>При изменении принципов обработки данных эта страница будет обновлена, а дата обновления вверху — изменена.</p>
+
+<h2>Контакты</h2>
+<p>Вопросы по обработке данных: makssavenec@gmail.com</p>
+
+<hr>
+
+<h1>Privacy Policy — Reply Helper</h1>
+<p class="updated">Last updated: August 13, 2026</p>
+
+<p>Reply Helper is a Chrome extension that helps users write replies in chat conversations.
+The user selects a message on a chat page, the extension sends it to the Grok model by xAI,
+and displays suggested replies. This policy describes what data is processed.</p>
+
+<h2>Who processes the data</h2>
+<p>The extension has no servers of its own. The developer does not receive, store, or have access
+to any user data. All data stays in the user's browser, except for what is sent directly to the
+xAI API to generate a reply (described below).</p>
+
+<h2>What data is processed</h2>
+<ul>
+  <li><strong>The selected message text</strong> — the conversation message a reply is requested for.</li>
+  <li><strong>A few preceding messages of the conversation</strong> — only if the user enabled conversation context in settings (up to 6 messages by default; configurable).</li>
+  <li><strong>Names of conversation participants</strong> — only if the user manually indicated where they appear on the page.</li>
+  <li><strong>Notes about the other person</strong> — facts saved by the user, or extracted by the extension from that person's messages.</li>
+  <li><strong>Extension settings</strong> — tone, reply criteria, selected model, color theme, list of allowed sites.</li>
+  <li><strong>xAI API key</strong> — entered by the user.</li>
+  <li><strong>Reply history and token usage statistics</strong> — recently generated replies and totals of requests/tokens.</li>
+</ul>
+<p>The extension does not collect browsing history, cookies, passwords, payment information,
+or location, and does not use analytics or tracking of any kind.</p>
+
+<h2>Where data is stored</h2>
+<p>All of the above is stored <strong>locally</strong> in the user's browser via
+<code>chrome.storage.local</code> and never leaves the device, except for the transfer to xAI
+described below. Data is not synced across devices and is never sent to the developer.</p>
+
+<h2>Data shared with third parties</h2>
+<p>When a reply is requested, the extension sends directly to the xAI API
+(<code>https://api.x.ai</code>): the selected message text, the context messages enabled by the user,
+notes about the other person, participant names (if configured), and the tone/criteria settings.
+This transfer is required for the core functionality — the model cannot compose a reply without
+receiving the text.</p>
+<p>Processing on the xAI side is governed by their terms:
+<a href="https://x.ai/legal/privacy-policy" target="_blank" rel="noopener">https://x.ai/legal/privacy-policy</a>.</p>
+<p>No data is shared with any other third party. Data is not sold, not used for advertising,
+and not used by the extension developer to train any models.</p>
+
+<h2>Where the extension runs</h2>
+<p>The extension is active only on domains the user has added to the allowed-sites list in settings.
+If the list is empty, the extension does not run anywhere and does not read page content.</p>
+
+<h2>Deleting data</h2>
+<p>At any time the user can clear notes from the panel, clear reply history and usage statistics in
+settings, and remove the API key from the settings field. Uninstalling the extension removes all
+data it stored.</p>
+
+<h2>Changes to this policy</h2>
+<p>If data handling changes, this page will be updated and the date above revised.</p>
+
+<h2>Contact</h2>
+<p>Questions about data handling: makssavenec@gmail.com</p>
+
+</body>
+</html>
